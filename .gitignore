@@ -1,0 +1,34 @@
+# 本机私密数据：绝不进公开仓库
+ybu_config.json
+ybu_config.json.tmp
+ybu_config*.json.bak
+run_state.json
+run_state.json.*.tmp
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# 编辑器与系统杂物
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# 本地临时产物 / 真实环境截图
+*.tmp
+artifacts/
+
+# 构建与打包产物（Release 资产由 GitHub Actions 生成）
+dist/
+build/
+*.spec
